@@ -10,7 +10,7 @@ model = joblib.load(BASE_DIR / "spam_model.pkl")
 st.set_page_config(
     page_title="PhishSense AI",
     page_icon="🛡️",
-    layout="centered"                                                                    
+    layout="centered"                                                                         
 )
 
 st.title("🛡️ PhishSense AI")
